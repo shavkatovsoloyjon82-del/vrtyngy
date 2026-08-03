@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Магазин Кроссовок</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="logo">SNEAKERS</div>
+    <div class="cart-info">🛒 Корзина: <span id="cart-count">0</span></div>
+  </header>
+
+  <!-- Заголовок -->
+  <section class="hero">
+    <h1>Каталог кроссовок</h1>
+    <p>Выбери свою пару и размер</p>
+  </section>
+
+  <!-- Сетка из 3 товаров -->
+  <main class="container">
+    <div class="products-grid">
+      
+      <!-- Кроссовки 1 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=500" alt="Nike Air Force 1">
+        <h3>Nike Air Force 1</h3>
+        <p class="price">$120.00</p>
+        
+        <div class="size-box">
+          <label>Размер:</label>
+          <select>
+            <option>40</option>
+            <option>41</option>
+            <option>42</option>
+            <option>43</option>
+          </select>
+        </div>
+
+        <button class="buy-btn" onclick="addToCart()">Добавить в корзину</button>
+      </div>
+
+      <!-- Кроссовки 2 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?w=500" alt="Adidas Ultraboost">
+        <h3>Adidas Ultraboost</h3>
+        <p class="price">$180.00</p>
+        
+        <div class="size-box">
+          <label>Размер:</label>
+          <select>
+            <option>40</option>
+            <option>41</option>
+            <option>42</option>
+            <option>43</option>
+          </select>
+        </div>
+
+        <button class="buy-btn" onclick="addToCart()">Добавить в корзину</button>
+      </div>
+
+      <!-- Кроссовки 3 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=500" alt="Jordan 1 Retro">
+        <h3>Jordan 1 Retro</h3>
+        <p class="price">$200.00</p>
+        
+        <div class="size-box">
+          <label>Размер:</label>
+          <select>
+            <option>40</option>
+            <option>41</option>
+            <option>42</option>
+            <option>43</option>
+          </select>
+        </div>
+
+        <button class="buy-btn" onclick="addToCart()">Добавить в корзину</button>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Скрипт клика -->
+  <script>
+    let count = 0;
+    function addToCart() {
+      count++;
+      document.getElementById('cart-count').textContent = count;
+      alert('Кроссовки добавлены в корзину!');
+    }
+  </script>
+
+</body>
+</html>
